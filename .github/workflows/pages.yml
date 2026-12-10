@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment-retry.outputs.page_url || steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -59,6 +59,7 @@ jobs:
               --jq '[.artifacts[] | select(.name == "github-pages" and .expired == false)] | length')
             if [ "$count" -ge 1 ]; then
               echo "the github-pages artifact is listed ($count)"
+              sleep 10
               exit 0
             fi
             echo "waiting for the github-pages artifact ($attempt/30)"
@@ -68,4 +69,15 @@ jobs:
           exit 1
 
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      # The artifacts API can still answer "Found 0 artifacts" right after the wait saw
+      # one; a second attempt after a pause installs the same artifact.
+      - name: Pause before retrying the deployment
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 10
+
+      - id: deployment-retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
