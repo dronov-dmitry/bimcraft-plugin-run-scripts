@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "plugin": {
+    "id": "bimcraft-scripts",
+    "abi": 2
+  },
+  "version": "0.6.0",
+  "released": "2026-12-10",
+  "notes": "Compiles and runs the documented BIMCraft scripting language inside the plugin sandbox, with a Scripts panel that lists built-in scripts and their presets.",
+  "module": {
+    "url": "https://github.com/dronov-dmitry/bimcraft-plugin-run-scripts/releases/download/v0.6.0/bimcraft-scripts-0.6.0.zip",
+    "sha256": "b5a6ec55e44f21ac39d210eefcf00ad4d810e393a833b5dd4ed4c21cc2485c7d",
+    "size": 773674
+  },
+  "signature": "ed25519:sRFD+w1KMjJlO15c5nl3UtuRWSxfLVaE09lRro/ebS5G8MrMV6EwC+9yDjSdy6lFYjU/nT1cFVs3Jv0Nk1YKBQ=="
+}
