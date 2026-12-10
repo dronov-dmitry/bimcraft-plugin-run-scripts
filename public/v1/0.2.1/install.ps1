@@ -20,7 +20,7 @@ $ErrorActionPreference = 'Stop'
 
 $PluginId = 'bimcraft-scripts'
 $PluginVersion = '0.2.1'
-$ArchiveUrl = 'https://github.com/dronov-dmitry/bimcraft-run-scripts/releases/download/v0.2.1/bimcraft-scripts-0.2.1.zip'
+$ArchiveUrl = 'https://github.com/dronov-dmitry/bimcraft-plugin-run-scripts/releases/download/v0.2.1/bimcraft-scripts-0.2.1.zip'
 $ArchiveSha256 = 'f97c40246d42bc749614ff56a78eb03b37b7f92cf318245c0645a82090270bda'
 
 function Pause-IfInteractive {

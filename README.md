@@ -5,7 +5,7 @@
 **BIMCraft Scripts** is a BIMCraft plugin that runs small scripts inside the
 application and saves you repetitive manual work.
 
-- Install page: <https://dronov-dmitry.github.io/bimcraft-run-scripts/>
+- Install page: <https://dronov-dmitry.github.io/bimcraft-plugin-run-scripts/>
 - Installation is one command — see "Installation" below.
 
 The first part of this file is for users, the second for whoever publishes the page.
@@ -40,7 +40,7 @@ Next time you just run it again.
 
 ## Installation
 
-1. Open the page <https://dronov-dmitry.github.io/bimcraft-run-scripts/>.
+1. Open the page <https://dronov-dmitry.github.io/bimcraft-plugin-run-scripts/>.
 2. Pick your system — Linux, macOS or Windows — and copy the command.
 3. Paste it into a terminal and press Enter.
 4. Confirm the installation and restart BIMCraft.
@@ -48,13 +48,13 @@ Next time you just run it again.
 **Linux and macOS:**
 
 ```bash
-curl -fsSL https://dronov-dmitry.github.io/bimcraft-run-scripts/install.sh | bash
+curl -fsSL https://dronov-dmitry.github.io/bimcraft-plugin-run-scripts/install.sh | bash
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
-iwr -useb https://dronov-dmitry.github.io/bimcraft-run-scripts/install.ps1 | iex
+iwr -useb https://dronov-dmitry.github.io/bimcraft-plugin-run-scripts/install.ps1 | iex
 ```
 
 The scripts live on the page itself: installation does not depend on a separate service.

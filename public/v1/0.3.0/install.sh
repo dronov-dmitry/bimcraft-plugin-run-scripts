@@ -21,7 +21,7 @@ set -euo pipefail
 
 PLUGIN_ID='bimcraft-scripts'
 PLUGIN_VERSION='0.3.0'
-ARCHIVE_URL='https://github.com/dronov-dmitry/bimcraft-run-scripts/releases/download/v0.3.0/bimcraft-scripts-0.3.0.zip'
+ARCHIVE_URL='https://github.com/dronov-dmitry/bimcraft-plugin-run-scripts/releases/download/v0.3.0/bimcraft-scripts-0.3.0.zip'
 ARCHIVE_SHA256='2a79de997d4e74e259644b45482a470b7b5839785b886d221d748d30ef462db9'
 
 WORK=''

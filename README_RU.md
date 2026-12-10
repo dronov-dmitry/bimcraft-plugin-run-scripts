@@ -5,7 +5,7 @@
 **BIMCraft Scripts** — плагин для BIMCraft, который выполняет небольшие скрипты
 внутри приложения и избавляет от повторяющейся ручной работы.
 
-- Страница установки: <https://dronov-dmitry.github.io/bimcraft-run-scripts/>
+- Страница установки: <https://dronov-dmitry.github.io/bimcraft-plugin-run-scripts/>
 - Установка занимает одну команду — см. раздел «Установка» ниже.
 
 Первая часть этого файла — для пользователя, вторая — для того, кто публикует
@@ -42,7 +42,7 @@
 
 ## Установка
 
-1. Откройте страницу <https://dronov-dmitry.github.io/bimcraft-run-scripts/>.
+1. Откройте страницу <https://dronov-dmitry.github.io/bimcraft-plugin-run-scripts/>.
 2. Выберите свою систему — Linux, macOS или Windows — и скопируйте команду.
 3. Вставьте её в терминал и нажмите Enter.
 4. Подтвердите установку и перезапустите BIMCraft.
@@ -50,13 +50,13 @@
 **Linux и macOS:**
 
 ```bash
-curl -fsSL https://dronov-dmitry.github.io/bimcraft-run-scripts/install.sh | bash
+curl -fsSL https://dronov-dmitry.github.io/bimcraft-plugin-run-scripts/install.sh | bash
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
-iwr -useb https://dronov-dmitry.github.io/bimcraft-run-scripts/install.ps1 | iex
+iwr -useb https://dronov-dmitry.github.io/bimcraft-plugin-run-scripts/install.ps1 | iex
 ```
 
 Скрипты лежат на самой странице: установка не зависит от отдельного сервиса. Для

@@ -176,6 +176,8 @@
     state.channel = channel;
     fillVersions(channel);
     show(el("release"));
+    const abiBadge = el("release-abi");
+    if (abiBadge) abiBadge.textContent = `ABI ${channel.plugin.abi}`;
     selectVersion(channel.latest || channel.versions[0].version);
     setOs(state.os);
     setStatus(`${channel.versions.length} build${channel.versions.length === 1 ? "" : "s"} published · ABI ${channel.plugin.abi}`);
