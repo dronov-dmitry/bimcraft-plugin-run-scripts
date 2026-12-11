@@ -3,10 +3,20 @@
   "plugin": {
     "id": "bimcraft-scripts",
     "name": "BIMCraft Scripts",
-    "abi": 3
+    "abi": 4
   },
-  "latest": "0.9.8",
+  "latest": "1.0.0",
   "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-11",
+      "notes": "BIMCraft Scripts 1.0.0",
+      "asset": {
+        "url": "https://github.com/dronov-dmitry/bimcraft-plugin-run-scripts/releases/download/v1.0.0/bimcraft-scripts-1.0.0.zip",
+        "size": 789899,
+        "sha256": "fc85aa07ceda6827fbd6f73bb0a0afbc3292ed32a43ec8134fb82e37e7bf77ef"
+      }
+    },
     {
       "version": "0.9.8",
       "released": "2026-12-11",
