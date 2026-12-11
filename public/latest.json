@@ -4,13 +4,13 @@
     "id": "bimcraft-scripts",
     "abi": 3
   },
-  "version": "0.8.0",
-  "released": "2026-12-10",
+  "version": "0.9.0",
+  "released": "2026-12-11",
   "notes": "Compiles and runs the documented BIMCraft scripting language, with a script list and debug folder.",
   "module": {
-    "url": "https://github.com/dronov-dmitry/bimcraft-plugin-run-scripts/releases/download/v0.8.0/bimcraft-scripts-0.8.0.zip",
-    "sha256": "e56039196052cf79b64150b4e45f3cea0dad71e4d3a711fbb7cf01fd70b8ebbf",
-    "size": 785375
+    "url": "https://github.com/dronov-dmitry/bimcraft-plugin-run-scripts/releases/download/v0.9.0/bimcraft-scripts-0.9.0.zip",
+    "sha256": "8cdbbb6296e0bb976788bfd2b104aae186c7ee41fd01d880e6f97e8162d9f083",
+    "size": 785302
   },
-  "signature": "ed25519:oXZ9+STWPcSTUHEqtykr8ZZiL50YHubx9Xx87R+pykpQH4XOP5HpkPiulakK3Hh07td1CkLkSO+gshVAyW3RDg=="
+  "signature": "ed25519:HY35kIRsOkWVA3Q3gz2bwwUO5EJoZFBZkzMR4DQqtp2S4TnPUjRQrtSREmD8wVdwTqsmK4xJk5Btl0ZTcFv2BQ=="
 }
