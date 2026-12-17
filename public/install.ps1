@@ -1,4 +1,4 @@
-# Installs the BIMCraft plugin bimcraft-scripts 1.3.6 into the user's plugins folder.
+# Installs the BIMCraft plugin bimcraft-scripts 1.3.7 into the user's plugins folder.
 #
 # Run it from the delivery site:
 #     iwr -useb <site>/v1/install.ps1 | iex
@@ -19,9 +19,9 @@ Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 
 $PluginId = 'bimcraft-scripts'
-$PluginVersion = '1.3.6'
-$ArchiveUrl = 'https://github.com/dronov-dmitry/bimcraft-plugin-run-scripts/releases/download/v1.3.6/bimcraft-scripts-1.3.6.zip'
-$ArchiveSha256 = 'b2291e6dd9c081cbf2d9bb1c9bbdd556f87503c2d6d057e04276ba989d34e20b'
+$PluginVersion = '1.3.7'
+$ArchiveUrl = 'https://github.com/dronov-dmitry/bimcraft-plugin-run-scripts/releases/download/v1.3.7/bimcraft-scripts-1.3.7.zip'
+$ArchiveSha256 = 'f700f402460649436ac81565bda58b2eb5d287d12584b85c64e138b8d5ec44ff'
 
 function Pause-IfInteractive {
     if ($env:BIMCRAFT_INSTALL_NO_PAUSE -ne '1') {
