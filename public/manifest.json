@@ -5,8 +5,38 @@
     "name": "BIMCraft Scripts",
     "abi": 5
   },
-  "latest": "1.3.12",
+  "latest": "1.3.15",
   "versions": [
+    {
+      "version": "1.3.15",
+      "released": "2026-12-19",
+      "notes": "BIMCraft Scripts 1.3.15",
+      "asset": {
+        "url": "https://github.com/dronov-dmitry/bimcraft-plugin-run-scripts/releases/download/v1.3.15/bimcraft-scripts-1.3.15.zip",
+        "size": 842456,
+        "sha256": "2e274f3b1a9a79c73dfeb95433245dc6a30f1dc16431304bd7adc70177f5f159"
+      }
+    },
+    {
+      "version": "1.3.14",
+      "released": "2026-12-18",
+      "notes": "BIMCraft Scripts 1.3.14",
+      "asset": {
+        "url": "https://github.com/dronov-dmitry/bimcraft-plugin-run-scripts/releases/download/v1.3.14/bimcraft-scripts-1.3.14.zip",
+        "size": 842059,
+        "sha256": "04d77dc7d4bb5dd0835444484f7a658ea18a27eaa9d536235c45bf17f33f79bc"
+      }
+    },
+    {
+      "version": "1.3.13",
+      "released": "2026-12-18",
+      "notes": "BIMCraft Scripts 1.3.13",
+      "asset": {
+        "url": "https://github.com/dronov-dmitry/bimcraft-plugin-run-scripts/releases/download/v1.3.13/bimcraft-scripts-1.3.13.zip",
+        "size": 842059,
+        "sha256": "efb88d5cb7101142789367cadde6e489dae4e88d9a761aa926cbf7de79da52e0"
+      }
+    },
     {
       "version": "1.3.12",
       "released": "2026-12-17",

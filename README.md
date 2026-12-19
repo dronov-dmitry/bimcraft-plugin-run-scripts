@@ -119,7 +119,7 @@ went wrong.
 
 The folder is self-contained for publishing on **GitHub Pages**: static files, no build,
 no dependencies and no Node.js. **It is the root of the git repository for GitHub**:
-`scripts/publish-pages.py` initializes the repository here, not in `delivery/`, so the
+`scripts/site-publish-pages.py` initializes the repository here, not in `delivery/`, so the
 backend and the root files never reach GitHub.
 
 ```
@@ -129,11 +129,11 @@ frontend/            ← the git repository root; only this folder goes to GitHu
     404.html         GitHub Pages serves it for addresses that do not exist
     styles.css
     app.js           reads manifest.json next to the page
-    config.js        repository link; written by scripts/build-site.py
-    manifest.json    the release channel; written by scripts/build-site.py
-    install.sh       the installer of the latest version; written by scripts/build-site.py
+    config.js        repository link; written by scripts/site-build.py
+    manifest.json    the release channel; written by scripts/site-build.py
+    install.sh       the installer of the latest version; written by scripts/site-build.py
     install.ps1
-    v1/<version>/    installers of pinned versions; written by scripts/build-site.py
+    v1/<version>/    installers of pinned versions; written by scripts/site-build.py
     favicon.svg
     robots.txt
     .nojekyll        turns off Jekyll processing
@@ -144,7 +144,7 @@ frontend/            ← the git repository root; only this folder goes to GitHu
 
 ## How it is published
 
-The delivery files are built before publication: `scripts/build-site.sh` reads the channel
+The delivery files are built before publication: `scripts/site-build.sh` reads the channel
 and the templates and rewrites `manifest.json`, `install.sh`, `install.ps1`, `v1/**` and
 `config.js`.
 
@@ -156,13 +156,13 @@ and the templates and rewrites `manifest.json`, `install.sh`, `install.ps1`, `v1
 3. deploys.
 
 The repository settings must say **Settings → Pages → Source: GitHub Actions**.
-`scripts/publish-pages.py` turns this on through `gh api` when `gh` is authorized.
+`scripts/site-publish-pages.py` turns this on through `gh api` when `gh` is authorized.
 
 The project address is `https://<owner>.github.io/<repo>/`. Every link in the page is
 **relative** — otherwise on project pages it would go to the domain root and return 404.
 
 The delivery is static: `manifest.json`, the installers and `config.js` are built by
-`scripts/build-site.py` and published by `scripts/publish-pages.sh`. The Worker is not in
+`scripts/site-build.py` and published by `scripts/site-publish-pages.sh`. The Worker is not in
 this repository and takes no part in the installation; Cloudflare is kept for the user
 database that will come later.
 
@@ -186,13 +186,13 @@ window.BIMCRAFT_DELIVERY = {
 };
 ```
 
-`scripts/build-site.py` writes it. The page needs no backend address: it reads versions
+`scripts/site-build.py` writes it. The page needs no backend address: it reads versions
 and the digest from `manifest.json` next to it, and the installers from `v1/<version>/`.
 
 ## Rules
 
 - Generated files (`manifest.json`, `install.sh`, `install.ps1`, `config.js`, `v1/**`) are
-  not edited by hand: `scripts/build-site.py` writes them from `releases.json`.
+  not edited by hand: `scripts/site-build.py` writes them from `releases.json`.
 - Do not add here: Node code, a build, `node_modules`, source maps, secrets or addresses
   that must not be published.
 - No absolute paths (`/styles.css`): the site lives in a subfolder.

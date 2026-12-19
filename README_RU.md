@@ -120,7 +120,7 @@ Python** с двумя действиями:
 
 Папка самодостаточна для публикации на **GitHub Pages**: статика без сборки, без
 зависимостей и без Node.js. **Это и есть корень git-репозитория для GitHub**:
-`scripts/publish-pages.py` инициализирует репозиторий здесь, а не в `delivery/`,
+`scripts/site-publish-pages.py` инициализирует репозиторий здесь, а не в `delivery/`,
 поэтому бэкенд и корневые файлы в GitHub не попадают.
 
 ```
@@ -130,11 +130,11 @@ frontend/            ← корень git-репозитория; в GitHub ух
     404.html         GitHub Pages отдаёт его на несуществующие адреса
     styles.css
     app.js           читает manifest.json рядом со страницей
-    config.js        ссылка на репозиторий; пишет scripts/build-site.py
-    manifest.json    канал релизов; пишет scripts/build-site.py
-    install.sh       установщик последней версии; пишет scripts/build-site.py
+    config.js        ссылка на репозиторий; пишет scripts/site-build.py
+    manifest.json    канал релизов; пишет scripts/site-build.py
+    install.sh       установщик последней версии; пишет scripts/site-build.py
     install.ps1
-    v1/<версия>/     установщики закреплённых версий; пишет scripts/build-site.py
+    v1/<версия>/     установщики закреплённых версий; пишет scripts/site-build.py
     favicon.svg
     robots.txt
     .nojekyll        отключает обработку Jekyll
@@ -145,7 +145,7 @@ frontend/            ← корень git-репозитория; в GitHub ух
 
 ## Как публикуется
 
-Файлы доставки собираются перед публикацией: `scripts/build-site.sh` читает канал и
+Файлы доставки собираются перед публикацией: `scripts/site-build.sh` читает канал и
 шаблоны и переписывает `manifest.json`, `install.sh`, `install.ps1`, `v1/**` и
 `config.js`.
 
@@ -157,13 +157,13 @@ frontend/            ← корень git-репозитория; в GitHub ух
 3. деплоит.
 
 В настройках репозитория должно стоять **Settings → Pages → Source: GitHub Actions**.
-`scripts/publish-pages.py` включает это через `gh api`, если `gh` авторизован.
+`scripts/site-publish-pages.py` включает это через `gh api`, если `gh` авторизован.
 
 Адрес проекта: `https://<owner>.github.io/<repo>/`. Все ссылки в странице
 **относительные** — иначе на project pages они уйдут в корень домена и получат 404.
 
 Доставка статическая: `manifest.json`, установщики и `config.js` собирает
-`scripts/build-site.py`, публикует `scripts/publish-pages.sh`. Worker в этом репозитории
+`scripts/site-build.py`, публикует `scripts/site-publish-pages.sh`. Worker в этом репозитории
 отсутствует и в установке не участвует; Cloudflare оставлен для будущей базы
 пользователей.
 
@@ -187,13 +187,13 @@ window.BIMCRAFT_DELIVERY = {
 };
 ```
 
-Его пишет `scripts/build-site.py`. Адрес бэкенда странице не нужен: версии и digest она
+Его пишет `scripts/site-build.py`. Адрес бэкенда странице не нужен: версии и digest она
 читает из `manifest.json` рядом с собой, а установщики — из `v1/<версия>/`.
 
 ## Правила
 
 - Сгенерированные файлы (`manifest.json`, `install.sh`, `install.ps1`, `config.js`,
-  `v1/**`) руками не правят: их пишет `scripts/build-site.py` из `releases.json`.
+  `v1/**`) руками не правят: их пишет `scripts/site-build.py` из `releases.json`.
 - Сюда не добавлять: Node-код, сборку, `node_modules`, карты исходников, секреты и
   адреса, которые нельзя публиковать.
 - Никаких абсолютных путей (`/styles.css`): сайт живёт в подпапке.
