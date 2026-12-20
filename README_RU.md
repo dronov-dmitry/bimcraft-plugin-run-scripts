@@ -120,7 +120,7 @@ Python** с двумя действиями:
 
 Папка самодостаточна для публикации на **GitHub Pages**: статика без сборки, без
 зависимостей и без Node.js. **Это и есть корень git-репозитория для GitHub**:
-`scripts/site-publish-pages.py` инициализирует репозиторий здесь, а не в `delivery/`,
+`scripts/pages-github-publish.py` инициализирует репозиторий здесь, а не в `delivery/`,
 поэтому бэкенд и корневые файлы в GitHub не попадают.
 
 ```
@@ -157,13 +157,13 @@ frontend/            ← корень git-репозитория; в GitHub ух
 3. деплоит.
 
 В настройках репозитория должно стоять **Settings → Pages → Source: GitHub Actions**.
-`scripts/site-publish-pages.py` включает это через `gh api`, если `gh` авторизован.
+`scripts/pages-github-publish.py` включает это через `gh api`, если `gh` авторизован.
 
 Адрес проекта: `https://<owner>.github.io/<repo>/`. Все ссылки в странице
 **относительные** — иначе на project pages они уйдут в корень домена и получат 404.
 
 Доставка статическая: `manifest.json`, установщики и `config.js` собирает
-`scripts/site-build.py`, публикует `scripts/site-publish-pages.sh`. Worker в этом репозитории
+`scripts/site-build.py`, публикует `scripts/pages-github-publish.sh`. Worker в этом репозитории
 отсутствует и в установке не участвует; Cloudflare оставлен для будущей базы
 пользователей.
 

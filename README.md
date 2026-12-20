@@ -119,7 +119,7 @@ went wrong.
 
 The folder is self-contained for publishing on **GitHub Pages**: static files, no build,
 no dependencies and no Node.js. **It is the root of the git repository for GitHub**:
-`scripts/site-publish-pages.py` initializes the repository here, not in `delivery/`, so the
+`scripts/pages-github-publish.py` initializes the repository here, not in `delivery/`, so the
 backend and the root files never reach GitHub.
 
 ```
@@ -156,13 +156,13 @@ and the templates and rewrites `manifest.json`, `install.sh`, `install.ps1`, `v1
 3. deploys.
 
 The repository settings must say **Settings → Pages → Source: GitHub Actions**.
-`scripts/site-publish-pages.py` turns this on through `gh api` when `gh` is authorized.
+`scripts/pages-github-publish.py` turns this on through `gh api` when `gh` is authorized.
 
 The project address is `https://<owner>.github.io/<repo>/`. Every link in the page is
 **relative** — otherwise on project pages it would go to the domain root and return 404.
 
 The delivery is static: `manifest.json`, the installers and `config.js` are built by
-`scripts/site-build.py` and published by `scripts/site-publish-pages.sh`. The Worker is not in
+`scripts/site-build.py` and published by `scripts/pages-github-publish.sh`. The Worker is not in
 this repository and takes no part in the installation; Cloudflare is kept for the user
 database that will come later.
 
