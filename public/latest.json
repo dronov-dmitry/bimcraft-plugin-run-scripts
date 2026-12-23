@@ -4,13 +4,13 @@
     "id": "bimcraft-scripts",
     "abi": 5
   },
-  "version": "1.4.4",
+  "version": "1.4.5",
   "released": "2026-12-23",
-  "notes": "BIMCraft Scripts 1.4.4",
+  "notes": "BIMCraft Scripts 1.4.5",
   "module": {
-    "url": "https://github.com/dronov-dmitry/bimcraft-plugin-run-scripts/releases/download/v1.4.4/bimcraft-scripts-1.4.4.zip",
-    "sha256": "bb338c4864f18d4ddbedf3d48ccc2d2c4669cec7e20ab7af0dc35b35e8358da4",
-    "size": 918098
+    "url": "https://github.com/dronov-dmitry/bimcraft-plugin-run-scripts/releases/download/v1.4.5/bimcraft-scripts-1.4.5.zip",
+    "sha256": "8cb466537199e618628f3b54c37312d465feaa4def9a040be3a3e58011e74f68",
+    "size": 918601
   },
-  "signature": "ed25519:CZM5FmB3HT5WgTjqYsNolr164bV2jOPDWrRhHpRviBKFmbo9Q6NooKjQDjJsjKIotVVSdZL/7Vy5IEanRROgCQ=="
+  "signature": "ed25519:CmgiJkRZTv8yKI9+Kc+1r1u5XG6StUpTwr+D1fKgxXL1cQB1SZl7cZN5+FBUtspA9Q3Zmi02gXhCRSmbNGcWAQ=="
 }
