@@ -5,8 +5,18 @@
     "name": "BIMCraft Scripts",
     "abi": 5
   },
-  "latest": "1.4.12",
+  "latest": "1.4.13",
   "versions": [
+    {
+      "version": "1.4.13",
+      "released": "2026-12-24",
+      "notes": "BIMCraft Scripts 1.4.13",
+      "asset": {
+        "url": "https://github.com/dronov-dmitry/bimcraft-plugin-run-scripts/releases/download/v1.4.13/bimcraft-scripts-1.4.13.zip",
+        "size": 934211,
+        "sha256": "0f4b29fef46bd44ea4316d6473411400643ba22727e8ed09db53b30762de82aa"
+      }
+    },
     {
       "version": "1.4.12",
       "released": "2026-12-24",
