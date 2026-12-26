@@ -5,6 +5,8 @@
 **BIMCraft Scripts** is a BIMCraft plugin that runs small scripts inside the
 application and saves you repetitive manual work.
 
+Site: [BIMCraft Scripts](https://bimcraft-scripts.pages.dev/)
+
 - Install page: <https://dronov-dmitry.github.io/bimcraft-plugin-run-scripts/>
 - Installation is one command — see "Installation" below.
 
@@ -73,11 +75,11 @@ trust, as with any other plugin.
 
 Where the plugin goes:
 
-| System | Folder |
-|---|---|
-| Linux | `~/.config/bimcraft/plugins` |
-| macOS | `~/Library/Application Support/BIMCraft/plugins` |
-| Windows | `%APPDATA%\BIMCraft\plugins` |
+| System  | Folder                                           |
+| ------- | ------------------------------------------------ |
+| Linux   | `~/.config/bimcraft/plugins`                     |
+| macOS   | `~/Library/Application Support/BIMCraft/plugins` |
+| Windows | `%APPDATA%\BIMCraft\plugins`                     |
 
 If you keep plugins elsewhere, set the folder in the `BIMCRAFT_PLUGINS` variable before
 running the command.
