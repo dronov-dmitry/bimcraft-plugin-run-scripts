@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# Installs the BIMCraft plugin bimcraft-scripts 1.4.26 into the user's plugins folder.
+# Installs the BIMCraft plugin bimcraft-scripts 1.4.27 into the user's plugins folder.
 #
 # Run it from the delivery site:
 #     curl -fsSL <site>/v1/install.sh | bash
@@ -20,9 +20,9 @@
 set -euo pipefail
 
 PLUGIN_ID='bimcraft-scripts'
-PLUGIN_VERSION='1.4.26'
-ARCHIVE_URL='https://github.com/dronov-dmitry/bimcraft-plugin-run-scripts/releases/download/v1.4.26/bimcraft-scripts-1.4.26.zip'
-ARCHIVE_SHA256='2c58aa758a12e20ce6fc8908a08d242cfc34165d1f51660a44086027ef9b63b5'
+PLUGIN_VERSION='1.4.27'
+ARCHIVE_URL='https://github.com/dronov-dmitry/bimcraft-plugin-run-scripts/releases/download/v1.4.27/bimcraft-scripts-1.4.27.zip'
+ARCHIVE_SHA256='07be32ac3253c9902787ca6368e11ce4ed302516c3a705ca278219e8c595157d'
 
 WORK=''
 STAGING=''
